@@ -1,0 +1,238 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+
+/* ============ GHL WRAPPER NEUTRALISER ============ */
+html,body{overflow-x:hidden!important}
+[id^="custom-code-"]{border:none!important;outline:none!important;box-shadow:none!important;max-width:100%!important;padding-left:0!important;padding-right:0!important}
+
+/* ============ ROOT / FULL-BLEED ESCAPE ============ */
+.lto{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;position:relative;overflow-x:clip;background:#06090F;color:#EEF1F7;font-family:Barlow,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;text-align:left;line-height:1.45}
+.lto *,.lto *::before,.lto *::after{box-sizing:border-box}
+.lto a{color:#FFD227;text-decoration:none}
+.lto p{margin:0}
+.lto h1,.lto h2{margin:0;font-weight:400}
+.lto img{display:block;max-width:100%}
+
+/* ============ THE ONE CONTENT CONTAINER ============ */
+.lto-wrap{max-width:1180px;margin-left:auto;margin-right:auto;padding-left:64px;padding-right:64px}
+@media(max-width:900px){.lto-wrap{padding-left:24px;padding-right:24px}}
+
+/* ============ ANIMATIONS ============ */
+@keyframes ltoFoil{0%{transform:translateX(-120%) rotate(8deg)}100%{transform:translateX(320%) rotate(8deg)}}
+
+/* ============ SECTION: WHAT YOU GET ============ */
+.lto-get{position:relative;width:100%;background:#0A0E18;border-bottom:1px solid rgba(255,255,255,.06);overflow:hidden;padding-top:56px;padding-bottom:60px}
+.lto-get .lto-wrap{position:relative;z-index:2}
+
+/* decorative floating card, pinned to the section's right edge */
+.lto-floatcard{position:absolute;top:14px;z-index:1;width:clamp(112px,13vw,196px);aspect-ratio:3/4;border-radius:9px;padding:4px;pointer-events:none;box-shadow:0 22px 50px rgba(0,0,0,.6)}
+.lto-floatcard.right{right:10px;transform:rotate(15deg);background:linear-gradient(200deg,#FFE778,#E8A800 55%,#4A3600)}
+.lto-floatcard img{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);border-radius:5px;object-fit:cover;z-index:2}
+.lto-floatfoil{position:absolute;inset:4px;border-radius:5px;overflow:hidden;z-index:4;display:block}
+.lto-floatfoil i{position:absolute;display:block}
+.lto-floatfoil i.tint{inset:0;mix-blend-mode:soft-light;background:conic-gradient(from 250deg,rgba(255,255,255,.16),transparent 26%,rgba(120,255,255,.13) 48%,transparent 70%,rgba(255,255,255,.14))}
+.lto-floatfoil i.sheen{top:-30%;left:0;width:34%;height:160%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);filter:blur(2px);animation:ltoFoil 6.4s linear infinite .6s}
+@media(max-width:900px){.lto-floatcard{opacity:.22}}
+
+.lto-h2{font-family:Anton,sans-serif;text-transform:uppercase;text-align:center;font-size:clamp(26px,5vw,42px);margin:0 0 8px;line-height:1.04}
+.lto-lede{text-align:center;color:#8B94A7;font-size:16px;margin:0 0 36px}
+
+.lto-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;align-items:stretch}
+.lto-panel{background:#11172A;border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.lto-panel.bonus{background:linear-gradient(160deg,#1B1330 0%,#11172A 60%);border-color:rgba(255,210,39,.3)}
+.lto-kicker{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:12px;color:#FFD227}
+.lto-kicker.orange{color:#FF8A1F}
+.lto-ptitle{font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:24px;line-height:1.1}
+.lto-ptitle.sm{font-size:22px;line-height:1.15}
+.lto-pbody{margin:0;font-size:15px;line-height:1.5;color:#99A2B5}
+.lto-value{margin-top:auto;font-family:'JetBrains Mono',monospace;font-size:12px;color:#6C7689}
+.lto-stack{display:grid;gap:16px}
+.lto-stack .lto-panel{gap:8px}
+
+/* ---- 3D book mock ---- */
+.lto-book{position:relative;width:168px;max-width:100%;aspect-ratio:3/4;margin:4px 0 2px 10px;transform:perspective(900px) rotateY(-15deg) rotateX(2deg);transform-style:preserve-3d}
+.lto-book .spine{position:absolute;left:-9px;top:4px;bottom:4px;width:11px;border-radius:3px 0 0 3px;background:linear-gradient(90deg,#4A3400,#8A6200 55%,#C69000);box-shadow:-3px 0 10px rgba(0,0,0,.5)}
+.lto-book .face{position:absolute;inset:0;overflow:hidden;border-radius:3px 7px 7px 3px;background:linear-gradient(160deg,#16203A 0%,#0C1120 46%,#1B0F08 100%);border:1px solid rgba(255,210,39,.32);box-shadow:14px 16px 40px rgba(0,0,0,.62);display:flex;flex-direction:column;justify-content:space-between;padding:15px 14px}
+.lto-book .gutter{position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,rgba(255,255,255,.16),rgba(0,0,0,.34))}
+.lto-book .ed{font-family:'JetBrains Mono',monospace;font-size:7px;letter-spacing:.2em;color:#FFD227;margin-bottom:9px}
+.lto-book .rule{width:22px;height:2px;background:#FFD227;margin-bottom:10px}
+.lto-book .bt{font-family:Anton,sans-serif;text-transform:uppercase;font-size:21px;line-height:.92;color:#F3F6FC;letter-spacing:.01em}
+.lto-book .bt em{font-style:normal;color:#FFD227}
+.lto-book .chips{display:flex;gap:3px;margin-bottom:8px}
+.lto-book .chips i{width:13px;height:18px;border-radius:2px;opacity:.85;display:block}
+.lto-book .chips i:nth-child(1){background:linear-gradient(150deg,#FF8A1F,#B31703)}
+.lto-book .chips i:nth-child(2){background:linear-gradient(150deg,#FFE778,#C69000)}
+.lto-book .chips i:nth-child(3){background:linear-gradient(150deg,#7ED0FF,#1B5A8A)}
+.lto-book .meta{font-family:'JetBrains Mono',monospace;font-size:6.5px;letter-spacing:.14em;color:#8B94A7;line-height:1.5}
+.lto-book .rel{position:relative}
+
+/* ---- comps table inside a panel ---- */
+.lto-comps{display:flex;flex-direction:column;gap:1px;background:rgba(255,255,255,.06);border-radius:8px;overflow:hidden;font-family:'JetBrains Mono',monospace;font-size:12px}
+.lto-comps .r{display:flex;justify-content:space-between;gap:10px;padding:9px 11px;background:#0C1120}
+.lto-comps .r span:first-child{color:#A8B1C2}
+.lto-comps .r span:last-child{color:#FFD227}
+
+/* ---- slab thumb ---- */
+.lto-slab{position:relative;width:108px;max-width:100%;aspect-ratio:3/4;margin-bottom:14px;border-radius:5px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#0A0E18}
+.lto-slab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lto-slab i{position:absolute;top:-30%;left:0;width:38%;height:160%;display:block;background:linear-gradient(90deg,transparent,rgba(255,255,255,.42),transparent);filter:blur(2px);animation:ltoFoil 7s linear infinite 1.1s}
+
+/* ---- value footer ---- */
+.lto-total{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:30px;padding:18px 0 0;border-top:1px dashed rgba(255,255,255,.14)}
+.lto-total .lbl{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:15px;color:#8B94A7}
+.lto-total .sep{width:6px;height:6px;border-radius:50%;background:#3A4356;display:block}
+.lto-total .now{font-family:Anton,sans-serif;font-size:26px;color:#FFD227}
+
+@media(max-width:900px){
+  .lto-get{padding-top:40px;padding-bottom:44px}
+  .lto-book{margin-left:6px}
+}
+</style>
+
+<div class="lto lto-b2" id="ltoB2">
+
+  <div class="lto-get">
+
+    <!-- decorative floating card -->
+    <div class="lto-floatcard right">
+      <img id="ltoFloatStack" alt="">
+      <span class="lto-floatfoil"><i class="tint"></i><i class="sheen"></i></span>
+    </div>
+
+    <div class="lto-wrap">
+      <h2 class="lto-h2" id="ltoGetH2">Here&rsquo;s everything you get today</h2>
+      <p class="lto-lede" id="ltoGetLede">Delivered to your inbox the second you order.</p>
+
+      <div class="lto-grid">
+
+        <!-- ===== card 1: core asset ===== -->
+        <div class="lto-panel">
+          <div class="lto-book">
+            <span class="spine"></span>
+            <div class="face">
+              <span class="gutter"></span>
+              <div class="rel">
+                <div class="ed">2026 EDITION</div>
+                <div class="rule"></div>
+                <div class="bt">The Rare<br>Card<br>Hunter&rsquo;s<br><em>Guide</em></div>
+              </div>
+              <div class="rel">
+                <div class="chips"><i></i><i></i><i></i></div>
+                <div class="meta">SPOT &middot; GRADE &middot; FLIP<br>60+ PAGES &middot; PDF</div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="lto-kicker" style="margin-bottom:6px">Core asset</div>
+            <div class="lto-ptitle" style="margin-bottom:8px">The Rare Card Hunter&rsquo;s Guide</div>
+            <p class="lto-pbody">60+ page PDF. Set-by-set breakdown of the print runs, errors, and holo patterns that move price.</p>
+          </div>
+          <div class="lto-value">value $67</div>
+        </div>
+
+        <!-- ===== card 2: benchmark sheet ===== -->
+        <div class="lto-panel">
+          <div class="lto-kicker">Included</div>
+          <div class="lto-ptitle">2026 Price Benchmark Sheet</div>
+          <p class="lto-pbody">Real closed-auction comps so you anchor to what buyers actually paid.</p>
+          <div class="lto-comps" id="ltoComps"></div>
+          <div class="lto-value">value $47</div>
+        </div>
+
+        <!-- ===== column 3: two stacked panels ===== -->
+        <div class="lto-stack">
+          <div class="lto-panel">
+            <div class="lto-kicker">Included</div>
+            <div class="lto-slab">
+              <img id="ltoSlab" alt="">
+              <i></i>
+            </div>
+            <div class="lto-ptitle sm">Grading Readiness Checklist</div>
+            <p class="lto-pbody">PSA / BGS basics &mdash; centering, surface, edges. Know before you pay submission fees.</p>
+            <div class="lto-value">value $37</div>
+          </div>
+          <div class="lto-panel bonus">
+            <div class="lto-kicker orange">Bonus</div>
+            <div class="lto-ptitle sm">Where to Buy &amp; Sell Map</div>
+            <p class="lto-pbody">Which marketplaces overpay, which undercut, and the fee math on each.</p>
+            <div class="lto-value">value $29</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="lto-total">
+        <span class="lbl" id="ltoTotalVal">Total value $180</span>
+        <span class="sep"></span>
+        <span class="now" id="ltoTotalNow">Yours today: $27</span>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  /* =====================================================================
+     EDIT ME  --  everything you can change lives in this one object
+     ===================================================================== */
+  var CFG = {
+    /* headings */
+    heading: 'Here’s everything you get today',
+    lede:    'Delivered to your inbox the second you order.',
+
+    /* the value strip at the bottom of this section */
+    totalValueText: 'Total value $180',
+    todayPriceText: 'Yours today: $27',
+
+    /* IMAGES -- upload to GHL Media Library, paste the hosted URLs here */
+    floatCard: 'https://assets.cdn.filesafe.space/sz4sVbBhLW7cX7keIHT6/media/6a88a851e6501a95183eb91e.png',
+    slabImage: 'https://assets.cdn.filesafe.space/sz4sVbBhLW7cX7keIHT6/media/6a88a8540f0af3d8960ca99b.png',
+
+    /* the comps rows inside the Benchmark Sheet card.
+       Add or remove rows freely -- the list renders whatever is here. */
+    comps: [
+      ['Pikachu Illustrator', '$16.4M'],
+      ['1st Ed. Charizard',   '$954K'],
+      ['Gold Star Charizard', '$168K'],
+      ['Shining Charizard',   '$26.7K'],
+      ['Base Set Pikachu',    '$4.3K']
+    ]
+  };
+  /* ========================= END EDIT ME ============================== */
+
+  function boot(){
+    var $ = function(id){ return document.getElementById(id); };
+    var root = $('ltoB2');
+    if(!root) return;
+
+    function txt(id,v){ var e=$(id); if(e && v!=null) e.textContent = v; }
+    function src(id,v){ var e=$(id); if(e && v) e.setAttribute('src', v); }
+
+    txt('ltoGetH2',    CFG.heading);
+    txt('ltoGetLede',  CFG.lede);
+    txt('ltoTotalVal', CFG.totalValueText);
+    txt('ltoTotalNow', CFG.todayPriceText);
+    src('ltoFloatStack', CFG.floatCard);
+    src('ltoSlab',       CFG.slabImage);
+
+    /* ---------- comps rows ---------- */
+    var comps = $('ltoComps');
+    if(comps && CFG.comps && CFG.comps.length){
+      comps.innerHTML = '';
+      for(var i=0; i<CFG.comps.length; i++){
+        var row = document.createElement('div');
+        row.className = 'r';
+        var a = document.createElement('span'); a.textContent = CFG.comps[i][0];
+        var b = document.createElement('span'); b.textContent = CFG.comps[i][1];
+        row.appendChild(a); row.appendChild(b);
+        comps.appendChild(row);
+      }
+    }
+  }
+
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
