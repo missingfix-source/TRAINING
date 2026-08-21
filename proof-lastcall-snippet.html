@@ -1,0 +1,250 @@
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap');
+
+/* ============ GHL WRAPPER NEUTRALISER ============ */
+html,body{overflow-x:hidden!important}
+[id^="custom-code-"]{border:none!important;outline:none!important;box-shadow:none!important;max-width:100%!important;padding-left:0!important;padding-right:0!important}
+
+/* ============ ROOT / FULL-BLEED ESCAPE ============ */
+.lto{width:100vw!important;max-width:100vw!important;margin-left:calc(50% - 50vw)!important;margin-right:calc(50% - 50vw)!important;position:relative;overflow-x:clip;background:#06090F;color:#EEF1F7;font-family:Barlow,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;text-align:left;line-height:1.45}
+.lto *,.lto *::before,.lto *::after{box-sizing:border-box}
+.lto a{color:#FFD227;text-decoration:none}
+.lto p{margin:0}
+.lto h1,.lto h2{margin:0;font-weight:400}
+.lto img{display:block;max-width:100%}
+
+/* ============ THE ONE CONTENT CONTAINER ============ */
+.lto-wrap{max-width:1180px;margin-left:auto;margin-right:auto;padding-left:64px;padding-right:64px}
+@media(max-width:900px){.lto-wrap{padding-left:24px;padding-right:24px}}
+
+/* ============ ANIMATIONS ============ */
+@keyframes ltoFoil{0%{transform:translateX(-120%) rotate(8deg)}100%{transform:translateX(320%) rotate(8deg)}}
+
+/* ============ SECTION: PROOF ============ */
+.lto-proof{position:relative;width:100%;background:#0A0E18;border-top:1px solid rgba(255,255,255,.06);overflow:hidden;padding-top:56px;padding-bottom:60px}
+.lto-proof .lto-wrap{position:relative;z-index:2}
+
+.lto-floatcard{position:absolute;top:14px;z-index:1;width:clamp(108px,12.5vw,188px);aspect-ratio:3/4;border-radius:9px;padding:4px;pointer-events:none;box-shadow:0 22px 50px rgba(0,0,0,.6)}
+.lto-floatcard.left{left:10px;transform:rotate(-17deg);background:linear-gradient(160deg,#FF8A1F,#B31703 60%,#3A0A18)}
+.lto-floatcard img{position:absolute;inset:4px;width:calc(100% - 8px);height:calc(100% - 8px);border-radius:5px;object-fit:cover;z-index:2}
+.lto-floatfoil{position:absolute;inset:4px;border-radius:5px;overflow:hidden;z-index:4;display:block}
+.lto-floatfoil i{position:absolute;display:block}
+.lto-floatfoil i.tint{inset:0;mix-blend-mode:soft-light;background:conic-gradient(from 120deg,rgba(255,255,255,.16),transparent 26%,rgba(120,255,255,.13) 48%,transparent 70%,rgba(255,255,255,.14))}
+.lto-floatfoil i.sheen{top:-30%;left:0;width:34%;height:160%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);filter:blur(2px);animation:ltoFoil 6.4s linear infinite 2.2s}
+@media(max-width:900px){.lto-floatcard{opacity:.22}}
+
+.lto-h2{font-family:Anton,sans-serif;text-transform:uppercase;text-align:center;font-size:clamp(24px,4.6vw,38px);margin:0 0 34px;line-height:1.05}
+
+.lto-tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.lto-quote{background:#11172A;border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:22px}
+.lto-stars{color:#FFD227;letter-spacing:3px;margin-bottom:12px;font-size:15px}
+.lto-qtext{margin:0 0 14px;font-size:16px;line-height:1.55;color:#D3D9E4}
+.lto-qwho{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:13px;color:#8B94A7}
+
+/* ---- verified sales table ---- */
+.lto-tblwrap{margin-top:34px;border:1px solid rgba(255,255,255,.08);border-radius:12px;overflow:hidden}
+.lto-tblhead{padding:16px 18px;background:#11172A;font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:15px;color:#FFD227}
+.lto-tblscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.lto-tbl{width:100%;min-width:420px;border-collapse:collapse;font-family:'JetBrains Mono',monospace}
+.lto-tbl th{text-align:left;font-weight:500;font-size:12px;letter-spacing:.06em;color:#8B94A7;background:rgba(255,255,255,.04);padding:10px 18px}
+.lto-tbl th:last-child,.lto-tbl td:last-child{text-align:right}
+.lto-tbl td{font-size:13px;padding:13px 18px;border-top:1px solid rgba(255,255,255,.05);color:#E3E8F1}
+.lto-tbl td:nth-child(2){color:#8B94A7}
+.lto-tbl td:last-child{color:#FFD227;white-space:nowrap}
+.lto-tbl tbody tr:nth-child(odd) td{background:#0C1120}
+.lto-tbl tbody tr:nth-child(even) td{background:#0A0F1C}
+
+/* ============ SECTION: LAST CALL ============ */
+.lto-last{width:100%;background:linear-gradient(180deg,#080C15 0%,#1A0E08 100%);padding-top:60px;padding-bottom:72px}
+.lto-lastcol{max-width:720px;margin-left:auto;margin-right:auto;text-align:center}
+.lto-lastkick{font-family:'Barlow Condensed',sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:13px;color:#FF8A1F;margin-bottom:14px}
+.lto-lasth2{font-family:Anton,sans-serif;text-transform:uppercase;font-size:clamp(28px,6vw,48px);line-height:1.02;margin:0 0 26px}
+
+.lto-clockrow{display:flex;justify-content:center;gap:10px;margin-bottom:30px;flex-wrap:wrap}
+.lto-unit{background:#11172A;border:1px solid rgba(255,210,39,.28);border-radius:10px;padding:14px 18px;min-width:84px}
+.lto-unit .n{font-family:Anton,sans-serif;font-size:clamp(30px,7vw,44px);color:#FFD227;line-height:1}
+.lto-unit.sec .n{color:#FF4D1C}
+.lto-unit .l{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.14em;color:#79839A;margin-top:6px}
+
+.lto-cta{display:block;width:100%;max-width:520px;margin:0 auto;text-align:center;font-family:Anton,sans-serif;text-transform:uppercase;letter-spacing:.04em;font-size:clamp(19px,4.4vw,25px);color:#0A0A0A!important;background:linear-gradient(180deg,#FFE778 0%,#FFD227 45%,#E8A800 100%);border-radius:10px;padding:20px 24px;box-shadow:0 12px 34px rgba(255,210,39,.22),inset 0 1px 0 rgba(255,255,255,.6);transition:filter .18s,transform .18s}
+.lto-cta:hover{filter:brightness(1.07);transform:translateY(-2px);color:#0A0A0A!important}
+.lto-disc{margin-top:30px;font-size:13px;line-height:1.6;color:#5F6A7E}
+
+@media(max-width:900px){
+  .lto-proof{padding-top:40px;padding-bottom:44px}
+  .lto-last{padding-top:44px;padding-bottom:52px}
+  .lto-unit{padding:12px 14px;min-width:74px}
+}
+</style>
+
+<div class="lto lto-b4" id="ltoB4">
+
+  <!-- ===== proof ===== -->
+  <div class="lto-proof">
+
+    <div class="lto-floatcard left">
+      <img id="ltoFloatProof" alt="">
+      <span class="lto-floatfoil"><i class="tint"></i><i class="sheen"></i></span>
+    </div>
+
+    <div class="lto-wrap">
+      <h2 class="lto-h2" id="ltoProofH2">Collectors already using the system</h2>
+
+      <div class="lto-tgrid" id="ltoQuotes"></div>
+
+      <div class="lto-tblwrap">
+        <div class="lto-tblhead" id="ltoTblHead">Featured sales &middot; verified auction records</div>
+        <div class="lto-tblscroll">
+          <table class="lto-tbl">
+            <thead><tr><th>CARD</th><th>GRADE</th><th>SALE</th></tr></thead>
+            <tbody id="ltoTblBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== last call ===== -->
+  <div class="lto-last">
+    <div class="lto-wrap">
+      <div class="lto-lastcol">
+        <div class="lto-lastkick" id="ltoLastKick">Price returns to $97 at midnight</div>
+        <h2 class="lto-lasth2" id="ltoLastH2">Last call for the $27 price</h2>
+
+        <div class="lto-clockrow">
+          <div class="lto-unit"><div class="n" id="ltoHH">--</div><div class="l">HRS</div></div>
+          <div class="lto-unit"><div class="n" id="ltoMM">--</div><div class="l">MIN</div></div>
+          <div class="lto-unit sec"><div class="n" id="ltoSS">--</div><div class="l">SEC</div></div>
+        </div>
+
+        <a class="lto-cta" id="ltoCta4" href="#lto-order">Get instant access &mdash; $27 &rarr;</a>
+        <div class="lto-disc" id="ltoDisc">Digital product. Not affiliated with, endorsed by, or sponsored by any trading card publisher or grading company. Card imagery shown is placeholder art.</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  /* =====================================================================
+     EDIT ME  --  everything you can change lives in this one object
+     ===================================================================== */
+  var CFG = {
+    /* countdown -- keep identical to BLOCK 1 and BLOCK 3 */
+    offerHours: 2,
+
+    /* where the button jumps to. This is BLOCK 3's id -- leave as is. */
+    ctaHref: '#lto-order',
+
+    /* IMAGE -- upload to GHL Media Library, paste the hosted URL here */
+    floatCard: 'https://assets.cdn.filesafe.space/sz4sVbBhLW7cX7keIHT6/media/6a88a8513556614796c907d8.png',
+
+    /* copy */
+    proofHeading: 'Collectors already using the system',
+    tableHeading: 'Featured sales · verified auction records',
+    lastKicker:   'Price returns to $97 at midnight',
+    lastHeading:  'Last call for the $27 price',
+    ctaText:      'Get instant access — $27 →',
+    disclaimer:   'Digital product. Not affiliated with, endorsed by, or sponsored by any trading card publisher or grading company. Card imagery shown is placeholder art.',
+
+    /* testimonials: [stars 1-5, quote, attribution] -- add or remove freely */
+    quotes: [
+      [5, 'Pulled a base set holo out of a $40 bulk lot because of the holo-pattern chapter. Graded a 9. That one card paid for the guide 300 times over.', 'Marcus D. · Ohio'],
+      [5, 'I was about to send eleven cards to PSA. The checklist told me only three were worth the fee. Saved me about $400 in submissions.', 'Priya S. · Toronto'],
+      [5, 'The comps sheet is the part nobody else gives you. I stopped guessing at prices and started quoting real closed sales.', 'Devon R. · Austin']
+    ],
+
+    /* sales table rows: [card, grade, sale price] -- add or remove freely */
+    sales: [
+      ['Pikachu Illustrator (1998)',     'PSA 10', '$16,400,000'],
+      ['1st Edition Charizard',          'PSA 10', '$954,000'],
+      ['Gold Star Charizard',            'PSA 10', '$168,000'],
+      ['Base Set Pikachu (red cheeks)',  'PSA 10', '$4,300']
+    ]
+  };
+  /* ========================= END EDIT ME ============================== */
+
+  function boot(){
+    var $ = function(id){ return document.getElementById(id); };
+    var root = $('ltoB4');
+    if(!root) return;
+
+    function txt(id,v){ var e=$(id); if(e && v!=null) e.textContent = v; }
+    function src(id,v){ var e=$(id); if(e && v) e.setAttribute('src', v); }
+    function href(id,v){ var e=$(id); if(e && v) e.setAttribute('href', v); }
+
+    txt('ltoProofH2', CFG.proofHeading);
+    txt('ltoTblHead', CFG.tableHeading);
+    txt('ltoLastKick',CFG.lastKicker);
+    txt('ltoLastH2',  CFG.lastHeading);
+    txt('ltoCta4',    CFG.ctaText);
+    txt('ltoDisc',    CFG.disclaimer);
+    src('ltoFloatProof', CFG.floatCard);
+    href('ltoCta4',      CFG.ctaHref);
+
+    /* ---------- testimonials ---------- */
+    var qbox = $('ltoQuotes');
+    if(qbox && CFG.quotes && CFG.quotes.length){
+      qbox.innerHTML = '';
+      for(var i=0; i<CFG.quotes.length; i++){
+        var q = CFG.quotes[i];
+        var n = Math.max(0, Math.min(5, parseInt(q[0], 10) || 5));
+        var cell = document.createElement('div');
+        cell.className = 'lto-quote';
+        var s = document.createElement('div');
+        s.className = 'lto-stars';
+        s.textContent = new Array(n + 1).join('★');
+        var p = document.createElement('p');
+        p.className = 'lto-qtext';
+        p.textContent = '“' + q[1] + '”';
+        var w = document.createElement('div');
+        w.className = 'lto-qwho';
+        w.textContent = q[2];
+        cell.appendChild(s); cell.appendChild(p); cell.appendChild(w);
+        qbox.appendChild(cell);
+      }
+    }
+
+    /* ---------- sales table ---------- */
+    var tbody = $('ltoTblBody');
+    if(tbody && CFG.sales && CFG.sales.length){
+      tbody.innerHTML = '';
+      for(var j=0; j<CFG.sales.length; j++){
+        var row = document.createElement('tr');
+        for(var k=0; k<3; k++){
+          var td = document.createElement('td');
+          td.textContent = CFG.sales[j][k];
+          row.appendChild(td);
+        }
+        tbody.appendChild(row);
+      }
+    }
+
+    /* ---------- countdown ---------- */
+    var KEY = 'lto-deadline';
+    function pad(n){ return String(n).length < 2 ? '0' + n : String(n); }
+    function deadline(){
+      var ms = CFG.offerHours * 3600 * 1000, end = 0;
+      try { end = Number(localStorage.getItem(KEY)) || 0; } catch(e){ end = 0; }
+      if(!end || !isFinite(end) || end - Date.now() > ms){
+        end = Date.now() + ms;
+        try { localStorage.setItem(KEY, String(end)); } catch(e){}
+      }
+      return end;
+    }
+    var END = deadline();
+    function tick(){
+      var s = Math.max(0, Math.floor((END - Date.now())/1000));
+      txt('ltoHH', pad(Math.floor(s/3600)));
+      txt('ltoMM', pad(Math.floor((s%3600)/60)));
+      txt('ltoSS', pad(s%60));
+    }
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
+})();
+</script>
